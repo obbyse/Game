@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        body {
+            background: wheat;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            font-family: wdaw;
+
+        }
+
+        @font-face {
+            font-family: wdaw;
+            src: url(wdaw.ttf);
+        }
+
+        #gamecanvas {
+            margin-top: -40px;
+            align-self: center;
+            background: rgb(255, 255, 255);
+            border-radius: 30px;
+            border: 10px solid rgb(0, 0, 0);
+            box-shadow: 10px 10px 30px rgb(0, 0, 0);
+        }
+
+        h1 {
+            align-self: center;
+            color: white;
+            -webkit-text-stroke: 3px black;
+            font-size: 75px;
+            text-shadow: 3px 3px 5px black;
+        }
+
+        #player {
+            position: absolute;
+            background-color: rgba(107, 1, 1, 0.164);
+            height: 50px;
+            width: 50px;
+
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <h1 id="text"> hello</h1>
+    <canvas id="gamecanvas" height="400" width="400"></canvas>
+    <script src="gamelogig.js"></script>
+</body>
+
+
+
+
+
+</html>
